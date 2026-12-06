@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## Unreleased
+
+### Fixed
+
+- Handle responses that end together one after another, instead of
+  nesting their handlers until `max-lisp-eval-depth` is exceeded.
+
 ## [0.5.0] - 2026-07-31
 
 ### Added
